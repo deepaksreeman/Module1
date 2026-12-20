@@ -63,6 +63,10 @@ EVEN
 ODD
 ```
 
+### Result
+
+The program executes successfully and produces the expected output.
+
 ---
 
 ## 2. Boolean Expression Evaluation
@@ -102,6 +106,10 @@ c: 2
 d: 9
 ```
 
+### Result
+
+The program executes successfully and produces the expected output.
+
 ---
 
 ## 3. Character Literal
@@ -128,6 +136,10 @@ print('a')
 T
 a
 ```
+
+### Result
+
+The program executes successfully and produces the expected output.
 
 ---
 
@@ -176,6 +188,10 @@ print(x.imag)
 5.0
 ```
 
+### Result
+
+The program executes successfully and produces the expected output.
+
 ---
 
 ## 5. Read and Print a String
@@ -205,6 +221,10 @@ print(men_stepped_on_the_moon)
 ```text
 Neil Armstrong
 ```
+
+### Result
+
+The program executes successfully and produces the expected output.
 
 #### Result
 
